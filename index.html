@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodTime</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap" rel="stylesheet" />
+  <style>
+        body {
+        font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#FFFDF6]">
+
+  <header class="flex justify-between items-center px-8 py-6 ">
+    <div class="text-2xl font-medium text-green-700">
+        <span class="italic">Food</span><span class="not-italic">Time</span>
+      </div>    <nav class="flex space-x-6 text-gray-700 font-medium">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Reservation</a>
+      <a href="#">Contact us</a>
+    </nav>
+    <div class="flex flex-row justify-between items-center space-x-10">
+         <a href="#" >Login</a>
+
+        <button class="bg-green-700 text-white px-4 py-2 rounded-full font-medium hover:bg-green-800">
+          🛒 My Cart
+        </button></div>
+   
+  </header>
+
+
+
+  <section class="px-6 py-10 max-w-6xl mx-auto">
+    <div class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col lg:flex-row">
+      
+      <div class="bg-[#E45834] text-white p-10 flex flex-col justify-center lg:w-1/2">
+        <h1 class="text-3xl md:text-4xl font-bold leading-snug mb-4">Something hot.<br>Something tasty.</h1>
+        <p class="text-sm md:text-base font-medium mb-6">
+          At Food Time: your destination for menu viewing,<br>
+          reservations, and easy dine-in or takeaway ordering!
+        </p>
+        <button class=" w-max border border-white text-white px-6 py-2 rounded-full font-medium hover:bg-white hover:text-[#E45834] transition">
+          Explore More
+        </button>
+      </div>
+  
+      <div class="lg:w-1/2 h-full">
+     
+        <img src="./images/Group 29.png" alt="food" class=" object-cover w-full h-full" />
+
+      </div>
+  
+    </div>
+  </section>
+  
+
+  <section class=" px-8 mt-6  flex flex-wrap gap-10 justify-center">
+    <button class="px-4 py-2 border border-[#E45834] text-[#E45834] rounded-xl font-medium">All</button>
+    <button class="px-4 py-2 bg-white text-gray-700 rounded-xl border">Main Dishes</button>
+    <button class="px-4 py-2 bg-white text-gray-700 rounded-xl border">Salad</button>
+    <button class="px-4 py-2 bg-white text-gray-700 rounded-xl border">Appetizers</button>
+    <button class="px-4 py-2 bg-white text-gray-700 rounded-xl border">Drinks</button>
+    <button class="px-4 py-2 bg-white text-gray-700 rounded-xl border">Sides</button>
+    <button class="px-4 py-2 bg-white text-gray-700 rounded-xl border">Desserts</button>
+  </section>
+
+  <section class="px-8 py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+      <img src="./images/menu1.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+      <h3 class="font-semibold text-lg">Butter Paneer Masala</h3>
+      <p class="text-sm text-gray-500 mt-1 mb-3">Delicious blend of soft paneer cheese and green peas in a creamy tomato sauce. </p>
+      <div class="flex justify-between items-center">
+        <span class="text-black font-semibold">₹300</span>
+        <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+      <img src="./images/menu2.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+      <h3 class="font-semibold text-lg">Hakka Noodles</h3>
+      <p class="text-sm text-gray-500 mt-1 mb-3">Stir-fried noodles tossed with crisp vegetables and savory sauces</p>
+      <div class="flex justify-between items-center">
+        <span class="text-black font-semibold">₹200</span>
+        <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+      <img src="./images/menu3.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+      <h3 class="font-semibold text-lg">Jeera Rice</h3>
+      <p class="text-sm text-gray-500 mt-1 mb-3">Fragrant basmati rice cooked with aromatic cumin seeds for a flavorful side</p>
+      <div class="flex justify-between items-center">
+        <span class="text-black font-semibold">₹150</span>
+        <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+        <img src="./images/menu4.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+        <h3 class="font-semibold text-lg">Jeera Rice</h3>
+        <p class="text-sm text-gray-500 mt-1 mb-3">A savory blend of fluffy rice, tender mushrooms, and crisp vegetables, stir-fried</p>
+        <div class="flex justify-between items-center">
+          <span class="text-black font-semibold">₹300</span>
+          <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+        </div>
+      </div>
+  
+
+  </section>
+
+
+  <section class="px-8 py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+      <img src="./images/menu5.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+      <h3 class="font-semibold text-lg">Butter Paneer Masala</h3>
+      <p class="text-sm text-gray-500 mt-1 mb-3">A comforting blend of lentils tempered with aromatic spices for a flavorful and soul-warming dish.</p>
+      <div class="flex justify-between items-center">
+        <span class="text-black font-semibold">₹180</span>
+        <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+      <img src="./images/menu6.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+      <h3 class="font-semibold text-lg">Hakka Noodles</h3>
+      <p class="text-sm text-gray-500 mt-1 mb-3">SCreamy and indulgent pasta tossed in a rich, velvety white sauce, perfectly complemented</p>
+      <div class="flex justify-between items-center">
+        <span class="text-black font-semibold">₹300</span>
+        <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+      <img src="./images/menu7.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+      <h3 class="font-semibold text-lg">Jeera Rice</h3>
+      <p class="text-sm text-gray-500 mt-1 mb-3"> Flaky, layered Indian bread cooked to golden perfection, offering a crispy exterior and a soft, buttery</p>
+      <div class="flex justify-between items-center">
+        <span class="text-black font-semibold">₹90</span>
+        <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md text-center">
+        <img src="./images/menu8.png" alt="meal" class="mx-auto mb-4 rounded-full" />
+        <h3 class="font-semibold text-lg">Jeera Rice</h3>
+        <p class="text-sm text-gray-500 mt-1 mb-3">Fresh veggies and melted cheese between soft bread, a tasty treat for any time of day!</p>
+        <div class="flex justify-between items-center">
+          <span class="text-black font-semibold">₹170</span>
+          <button class="text-green-700 border border-green-700 px-3 py-1 rounded-full text-sm hover:bg-green-100">Add to Cart</button>
+        </div>
+      </div>
+  
+
+  </section>
+
+  <div class="flex justify-center mb-10">
+    <button class="bg-[#468764] text-white px-6 py-2 rounded-full font-medium hover:bg-green-800">View More</button>
+  </div>
+
+  <footer class="bg-[#E45834] py-6 px-4 flex justify-center gap-8 text-white text-sm font-medium">
+    <div class="flex flex-row items-center gap-4">
+      <img src="./images/food1.png" alt="Blueberry" class="mb-1 rounded-full" />
+      Blueberry <br/> Cheesecake
+    </div>
+    <div class="flex flex-row items-center gap-4">
+      <img src="./images/food2.png" alt="Honey" class="mb-1 rounded-full" />
+      Honey Chili Potato
+    </div>
+    <div class="flex flex-row items-center gap-4">
+      <img src="./images/food3.png" alt="Paratha" class="mb-1 rounded-full" />
+      Laccha <br/> Paratha
+    </div>
+    <div class="flex flex-row items-center gap-4">
+      <img src="./images/food4.png" alt="Momos" class="mb-1 rounded-full" />
+      Veg Steam Momos
+    </div>
+  </footer>
+
+
+  <section class="px-6 py-10 max-w-6xl mx-auto">
+    <div class="flex flex-col justify-start text-start gap-6">
+    <h6 class="flex justify-center text-center text-3xl font-bold">Our Specialty</h6>
+    <div class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col lg:flex-row">
+     
+      <div class="text-black p-10 pt-14 flex flex-col items-start justify-start lg:w-1/2">
+        <h1 class="text-3xl md:text-4xl font-bold leading-snug mb-4">Daal Makhni</h1>
+        <p class="text-sm md:text-base font-medium mb-6 ">Discover the star of our menu: Dal Makhni Slow-<br>cooked lentils infused with aromatic spices create a <br> rich, creamy stew that's both comforting and<br> flavorful. Served with fragrant basmati rice, it's<br> a delicious journey for your taste buds that you won't <br>want to miss. Taste the tradition, experience the<br> magic – only at our restaurant!
+        </p>
+        <button class=" w-max bg-[#468764] border border-white text-white px-6 py-2 rounded-full font-medium hover:bg-white  ">
+          Add to cart
+        </button>
+      </div>
+  
+      <div class="lg:w-1/2 h-full">
+     
+        <img src="./images/foodie.png" alt="food" class=" object-cover w-full h-full" />
+
+      </div>
+  
+    </div>
+</div>
+
+</section>
+
+<section class="px-6 py-10 max-w-6xl mx-auto">
+    <div class="flex flex-col justify-start text-start gap-6">
+      <h6 class="flex justify-center text-center text-3xl font-bold">Our Services</h6>
+  
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col lg:flex-row">
+  
+        <div class="bg-[#f1f8f5] text-black p-10 flex flex-col justify-center items-center lg:w-1/2 gap-4">
+          <div class=" text-4xl mb-2">
+            <img src="./images/fork.png" alt="food" class=" object-cover " />
+
+          </div>
+          <h3 class="text-2xl font-semibold">Wide selection of Dishes</h3>
+          <p class="text-sm text-gray-700">
+            Explore our variety of dishes and experience excellent service.
+          </p>
+        </div>
+  
+        <div class="bg-white text-black p-10 flex flex-row justify-between lg:w-1/2 gap-12">
+          
+          <div class="flex flex-col items-center">
+            <div class="text-green-600 text-4xl mb-2">
+                <!-- <img src="./booking.png" alt="food" class=" object-cover w-full h-full" /> -->
+
+            </div>
+            <div class="flex flex-col md:flex-row  p-6 rounded-2xl gap-10 justify-center items-center">
+  
+                <div class="flex flex-col items-center text-center max-w-xs">
+                  <div class="text-green-600 text-5xl mb-3">
+                    <img src="./images/booking.png" alt="booking" class="w-10 h-10" />
+                  </div>
+                  <h3 class="text-xl font-semibold">Easy booking process</h3>
+                  <p class="text-sm text-gray-600 mt-1">
+                    Book with ease using our convenient reservation services.
+                  </p>
+                </div>
+              
+                <div class="flex flex-col items-center text-center max-w-xs">
+                  <div class="text-green-600 text-5xl mb-3">
+                    <img src="./images/faster.png" alt="faster" class="w-10 h-10" />
+                  </div>
+                  <h3 class="text-xl font-semibold">Faster takeaway dine in</h3>
+                  <p class="text-sm text-gray-600 mt-1">
+                    Experience quicker takeaway and dine-in options for your convenience.
+                  </p>
+                </div>
+              
+              </div>
+              
+          
+          </div>
+  
+        </div>
+  
+      </div>
+    </div>
+  </section>
+    
+
+  <section class="px-6 py-10 max-w-6xl mx-auto">
+    <div class="flex flex-col justify-start text-start gap-6">
+      <h6 class="flex justify-center text-3xl font-bold">Reservation</h6>
+  
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col lg:flex-row">
+  
+        <div class="lg:w-1/2 h-96 lg:h-auto">
+          <img src="./images/restaurant.png" alt="restaurant" class="object-cover w-full h-full">
+        </div>
+  
+        <div class="lg:w-1/2 p-10 bg-[#fef9f6] flex flex-col justify-center">
+          <form class="space-y-5 w-full max-w-md mx-auto">
+  
+            <div>
+              <label class="block text-sm font-medium mb-1">Name</label>
+              <input type="text" placeholder="Enter your name" class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" />
+            </div>
+  
+            <div>
+              <label class="block text-sm font-medium mb-1">Date</label>
+              <input type="date" placeholder="Enter date" class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" />
+            </div>
+  
+            <div>
+              <label class="block text-sm font-medium mb-1">Time</label>
+              <input type="time" placeholder="Enter time" class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" />
+            </div>
+  
+            <div>
+              <label class="block text-sm font-medium mb-1">People</label>
+              <input type="number" placeholder="Enter number of people" class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" />
+            </div>
+  
+            <button type="submit" class="bg-green-700 text-white px-6 py-2 rounded-full font-medium hover:bg-green-600">
+              Find a Table
+            </button>
+          </form>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+  
+  <section class="px-6 py-10 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-6">About Us</h2>
+  
+    <div class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col lg:flex-row items-center lg:items-center p-6 lg:p-10 gap-8">
+      
+      <div class="lg:w-1/2 text-left">
+        <p class="text-sm md:text-base font-medium text-gray-800">
+          Welcome to Food Time! We're all about delicious food served with a smile. At our restaurant, we believe in good times and great meals. Our chefs cook up tasty dishes with love, using fresh ingredients to give you a flavor-packed experience. Whether you're dining in or grabbing a quick takeaway, we're here to make every mealtime special. Come join us for a food adventure that's sure to leave you satisfied and smiling!
+        </p>
+      </div>
+  
+      <div class="lg:w-1/2 h-full">
+        <img src="./images/about.png" alt="Dining guests" class="w-full h-full object-cover rounded-xl">
+      </div>
+  
+    </div>
+  </section>
+  
+
+ 
+  
+  <footer class="bg-[#468764] text-white py-14 ">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+  
+        <div>
+          <h4 class="text-lg font-semibold mb-2">FoodTime</h4>
+          <p class="text-sm">
+            At Food Time, savor the finest flavors crafted with care from fresh, quality ingredients!
+          </p>
+        </div>
+  
+        <div>
+          <h4 class="text-lg font-semibold mb-2">Quick links</h4>
+          <ul class="space-y-1 text-sm">
+            <li><a href="#" class="hover:underline">Browse Foodtime</a></li>
+            <li><a href="#" class="hover:underline">Browse Food time</a></li>
+            <li><a href="#" class="hover:underline">Registrations</a></li>
+          </ul>
+        </div>
+  
+        <div>
+          <h4 class="text-lg font-semibold mb-2">About</h4>
+          <ul class="space-y-1 text-sm">
+            <li><a href="#" class="hover:underline">About us</a></li>
+            <li><a href="#" class="hover:underline">Mission</a></li>
+            <li><a href="#" class="hover:underline">Contact</a></li>
+          </ul>
+        </div>
+  
+        <div>
+          <h4 class="text-lg font-semibold mb-2">Social</h4>
+          <ul class="space-y-1 text-sm">
+            <li><a href="#" class="hover:underline">Twitter</a></li>
+            <li><a href="#" class="hover:underline">Instagram</a></li>
+            <li><a href="#" class="hover:underline">Facebook</a></li>
+          </ul>
+        </div>
+  
+      </div>
+  
+      <div class="text-center text-sm mt-10 border-t border-white/20 pt-4">
+        © 2024 All rights reserved
+      </div>
+    </div>
+  
+  </footer>
+  
+
+</body>
+</html>
